@@ -26,6 +26,14 @@ Quickly counts lines of code by language.
 brew install alfredjeanlab/tap/ripcloc
 ```
 
+### prosecop
+
+Checks identifiers and doc comments against a repository's house style.
+
+```bash
+brew install alfredjeanlab/tap/prosecop
+```
+
 ### claudeless
 
 A Claude CLI simulator for integration testing.
