@@ -1,8 +1,8 @@
 class Trucker < Formula
   desc "Shares compiled crates between worktrees as a rustc wrapper"
   homepage "https://github.com/alfredjeanlab/trucker"
-  url "https://github.com/alfredjeanlab/trucker/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "98e587ba5bf54d15da7b0d80155bcbee75d5dad59a4ee7b62106df69243ec023"
+  url "https://github.com/alfredjeanlab/trucker/archive/refs/tags/v1.0.3.tar.gz"
+  sha256 "6b4919fd9d6bf32bc6fe00a497aebcb2cfe61f570c3f0a9b3eeab8efd7b7baa4"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
